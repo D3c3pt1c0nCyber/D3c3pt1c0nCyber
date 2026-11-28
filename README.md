@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=220&text=root%40joie%3A~%24%20whoami&fontSize=46&fontAlignY=38&desc=DEFENSIVE%20SECURITY%20%7C%20GRC%20%7C%20AI%20AUTOMATION&descAlignY=65&color=0:050b07,55:0b1f12,100:12351b&fontColor=39ff88&descColor=a3e6b5&animation=fadeIn" alt="root@joie:~$ whoami — Defensive Security | GRC | AI Automation" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=220&text=root%40joie%3A~%24%20whoami&fontSize=46&fontAlignY=38&desc=INFORMATION%20SECURITY%20ANALYST%20-%20GRC&descAlignY=65&color=0:050b07,55:0b1f12,100:12351b&fontColor=39ff88&descColor=a3e6b5&animation=fadeIn" alt="root@joie:~$ whoami — Information Security Analyst - GRC" />
 </p>
 
 <p align="center">
