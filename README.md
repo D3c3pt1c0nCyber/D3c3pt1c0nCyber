@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=220&text=root%40joie%3A~%24%20whoami&fontSize=46&fontAlignY=38&desc=INFORMATION%20SECURITY%20ANALYST%20-%20GRC&descAlignY=65&color=0:050b07,55:0b1f12,100:12351b&fontColor=39ff88&descColor=a3e6b5&animation=fadeIn" alt="root@joie:~$ whoami — Information Security Analyst - GRC" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=220&text=root%40joie%3A~%24%20whoami&fontSize=46&fontAlignY=38&desc=INFORMATION%20SECURITY%20ANALYST%20-%20GRC&descAlignY=65&color=0:050b07,55:0b1f12,100:12351b&fontColor=39ff88&descColor=a3e6b5&animation=fadeIn" alt="root@joie:~$ whoami — Security Operations Center, Information Security, Security Operations" />
 </p>
 
 <p align="center">
@@ -12,7 +12,7 @@
 ## `joie@secops:~$ whoami`
 
 ```text
-Joie | Information Security Analyst
+Joie Sayen | Information Security Analyst
 
 6+ years across GRC, pre-sales security, incident response, threat hunting,
 and vulnerability assessment. I lead vendor security questionnaire and RFP
