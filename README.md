@@ -53,10 +53,6 @@ Exploring         : Agentic vulnerability assessment, AI-assisted defense
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=D3c3pt1c0nCyber&theme=dark&hide_border=true&ring=39ff88&fire=39ff88&currStreakLabel=39ff88" alt="GitHub contribution streak" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=D3c3pt1c0nCyber&bg_color=0d1117&color=39ff88&line=22c55e&point=a3e6b5&area=true&hide_border=true&custom_title=Contribution%20Activity" alt="Contribution activity graph" />
-</p>
-
 ## `joie@secops:~$ ls ./grc-projects`
 
 | Project | Capability |
